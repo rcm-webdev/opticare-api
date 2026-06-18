@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OptiCare.Api", "OptiCare.Api\OptiCare.Api.csproj", "{19BAD3C6-5F21-49D2-8A46-1CD624CE3818}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OptiCare.Tests", "OptiCare.Tests\OptiCare.Tests.csproj", "{5525AD24-AC76-4591-8229-67B4B513CBA7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19BAD3C6-5F21-49D2-8A46-1CD624CE3818}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19BAD3C6-5F21-49D2-8A46-1CD624CE3818}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19BAD3C6-5F21-49D2-8A46-1CD624CE3818}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19BAD3C6-5F21-49D2-8A46-1CD624CE3818}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5525AD24-AC76-4591-8229-67B4B513CBA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5525AD24-AC76-4591-8229-67B4B513CBA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5525AD24-AC76-4591-8229-67B4B513CBA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5525AD24-AC76-4591-8229-67B4B513CBA7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
