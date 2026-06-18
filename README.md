@@ -81,5 +81,3 @@ Nine tests, two layers:
 | `WebApplicationFactory` tests | Playwright / Supertest E2E | Real pipeline, in-memory, isolated |
 | Data-annotation validation → 400 | Zod / server-side validation | Reject bad input at the boundary |
 
-> First .NET project, built to make the move from TypeScript/Python to the
-> Microsoft stack concrete rather than aspirational.
